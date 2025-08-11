@@ -1,0 +1,12 @@
+FROM python:3.13.5-slim
+
+WORKDIR /app
+
+RUN apt-get update && apt-get install -y libmagic1
+
+COPY requirements/dev.txt .
+RUN pip install --no-cache-dir -r dev.txt
+
+COPY . .
+
+CMD ["python", "-m", "src.main", "--debug"]

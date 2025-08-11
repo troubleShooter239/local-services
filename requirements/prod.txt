@@ -1,0 +1,23 @@
+asyncpg>=0.30.0
+bcrypt==4.0.1
+email_validator>=2.2.0
+fastapi==0.115.12
+passlib==1.7.4
+pydantic>=2.11.4
+pydantic-settings>=2.9.1
+PyJWT>=2.10.1
+uvloop>=0.21.0 ; sys_platform != 'win32'
+sqlalchemy>=2.0.40
+uvicorn>=0.34.2
+httptools>=0.6.4
+sqladmin>=0.20.1
+loguru>=0.7.3
+fastapi-mail>=1.5.0
+redis>=6.2.0
+aiobotocore>=2.22.0
+python-magic>=0.4.27
+python-magic-bin>=0.4.14 ; sys_platform == 'win32'
+orjson>=3.10.18
+pytest>=8.4.1
+httpx>=0.28.1
+pytest_asyncio>=1.0.0
